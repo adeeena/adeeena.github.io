@@ -16,7 +16,6 @@
   --gutter: clamp(24px, 5.55vw, 80px);
   --font-display: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
   --font-mono: "Cutive Mono", ui-monospace, Menlo, Consolas, monospace;
-  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .075 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
 *,
@@ -320,7 +319,7 @@ p {
   min-height: 1600px;
   padding: 72px 0;
   background-color: var(--pink);
-  background-image: var(--grain);
+  background-image: url("/images/grain.svg");
 }
 
 .archive-heading {
@@ -423,7 +422,7 @@ p {
 .post-shell {
   padding: clamp(72px, 9vw, 128px) 0;
   background-color: var(--paper);
-  background-image: var(--grain);
+  background-image: url("/images/grain.svg");
 }
 
 .post-shell > .container {
