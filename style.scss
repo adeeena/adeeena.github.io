@@ -344,10 +344,12 @@ p {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 24px;
+  min-width: 0;
 }
 
 .post-card {
   display: flex;
+  min-width: 0;
   min-height: 320px;
   flex-direction: column;
   padding: clamp(24px, 3.5vw, 48px);
@@ -401,8 +403,10 @@ p {
 }
 
 .post-card .entry {
+  min-width: 0;
   color: var(--muted);
   font-size: 16px;
+  overflow-wrap: anywhere;
 }
 
 .post-card .entry p {
@@ -635,11 +639,70 @@ p {
 }
 
 .archive-hero {
-  min-height: 640px;
+  height: auto;
+  min-height: 560px;
+  padding-bottom: 80px;
 }
 
 .archive-list {
   padding-bottom: clamp(88px, 10vw, 136px);
+}
+
+.archive-year + .archive-year {
+  margin-top: 96px;
+}
+
+.archive-year > h3 {
+  margin: 0 0 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(32, 30, 31, 0.28);
+  font-size: clamp(32px, 4vw, 56px);
+}
+
+.archive-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.archive-card {
+  display: grid;
+  min-width: 0;
+  min-height: 150px;
+  align-content: start;
+  gap: 12px;
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--paper);
+  color: var(--ink);
+  text-decoration: none;
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.archive-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(32, 30, 31, 0.34);
+  box-shadow: 0 10px 22px rgba(32, 30, 31, 0.09);
+}
+
+.archive-card .post-date {
+  margin: 0;
+}
+
+.archive-card__title {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.archive-card__topics {
+  margin-top: auto;
+  color: var(--muted);
+  font: 400 12px/1.4 var(--font-mono);
+  overflow-wrap: anywhere;
 }
 
 .page-not-found h1 {
@@ -699,12 +762,20 @@ p {
     min-height: 100svh;
   }
 
+  .archive-hero {
+    height: auto;
+    min-height: 500px;
+    padding: 72px 0 64px;
+  }
+
   .posts {
     grid-template-columns: 1fr;
   }
 
   .post-card {
     min-height: 220px;
+    width: 100%;
+    max-width: 100%;
   }
 
   .post-card__media {
@@ -719,6 +790,19 @@ p {
   .post-card .entry {
     font-size: 14px;
     line-height: 1.5;
+  }
+
+  .archive-year + .archive-year {
+    margin-top: 64px;
+  }
+
+  .archive-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .archive-card {
+    min-height: 0;
+    padding: 20px;
   }
 
   .post-date {
@@ -778,6 +862,10 @@ p {
 
   .post-card .read-more {
     padding-top: 20px;
+  }
+
+  .archive-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
