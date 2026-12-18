@@ -315,8 +315,7 @@ p {
 
 .post-archive {
   position: relative;
-  height: 200svh;
-  min-height: 1600px;
+  min-height: 100svh;
   padding: 72px 0;
   background-color: var(--pink);
   background-image: url("/images/grain.svg");
@@ -356,6 +355,26 @@ p {
   border-radius: 20px;
   background: var(--paper);
   transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.post-card__media {
+  display: block;
+  margin: calc(-1 * clamp(24px, 3.5vw, 48px)) calc(-1 * clamp(24px, 3.5vw, 48px)) 24px;
+  overflow: hidden;
+  border-radius: 20px 20px 0 0;
+  aspect-ratio: 16 / 7;
+  background: var(--paper-deep);
+}
+
+.post-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 180ms ease;
+}
+
+.post-card:hover .post-card__media img {
+  transform: scale(1.02);
 }
 
 .post-card:hover {
@@ -454,9 +473,25 @@ p {
   letter-spacing: -0.06em;
 }
 
+.post-single__hero {
+  margin: 0 0 56px;
+  overflow: hidden;
+  border-radius: 20px;
+  aspect-ratio: 16 / 8;
+  background: var(--paper-deep);
+}
+
+.post-single__hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 .post-single .entry {
+  min-width: 0;
   font-size: clamp(18px, 2vw, 22px);
   line-height: 1.72;
+  overflow-wrap: anywhere;
 }
 
 .post-single .entry p {
@@ -465,6 +500,8 @@ p {
 
 .post-single .entry a {
   color: var(--blue);
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .post-single .entry blockquote {
@@ -480,10 +517,17 @@ p {
   background: var(--paper-deep);
   padding: 0.12em 0.35em;
   font: 0.9em/1.4 var(--font-mono);
+  overflow-wrap: anywhere;
+}
+
+.post-single .entry .highlighter-rouge {
+  max-width: 100%;
+  overflow-x: auto;
 }
 
 .post-single .entry pre {
-  overflow: auto;
+  max-width: 100%;
+  overflow-x: auto;
   margin: 2em 0;
   padding: 24px;
   border-radius: 12px;
@@ -494,6 +538,9 @@ p {
 .post-single .entry pre code {
   padding: 0;
   background: transparent;
+  overflow-wrap: normal;
+  white-space: pre;
+  word-break: normal;
 }
 
 .post-single__footer {
@@ -587,6 +634,14 @@ p {
   padding: 120px 0;
 }
 
+.archive-hero {
+  min-height: 640px;
+}
+
+.archive-list {
+  padding-bottom: clamp(88px, 10vw, 136px);
+}
+
 .page-not-found h1 {
   font-size: clamp(48px, 8vw, 104px);
 }
@@ -641,8 +696,7 @@ p {
   }
 
   .post-archive {
-    height: 200svh;
-    min-height: 1688px;
+    min-height: 100svh;
   }
 
   .posts {
@@ -651,6 +705,10 @@ p {
 
   .post-card {
     min-height: 220px;
+  }
+
+  .post-card__media {
+    margin: -24px -24px 20px;
   }
 
   .post-card h3 {
@@ -699,6 +757,10 @@ p {
   .post-card {
     min-height: 280px;
     padding: 24px;
+  }
+
+  .post-card__media {
+    margin: -24px -24px 20px;
   }
 
   .post-card h3 {

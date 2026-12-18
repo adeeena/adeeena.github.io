@@ -1,0 +1,37 @@
+---
+layout: default
+title: Article archive
+permalink: /archive/
+---
+
+<section class="journal-hero archive-hero" aria-labelledby="archive-hero-title">
+  <div class="container">
+    <span class="terminal-label">technical notes / full archive</span>
+    <h1 id="archive-hero-title">Every article in one place<span class="hero-dot" aria-hidden="true"></span></h1>
+    <p class="journal-hero__lead">{{ site.posts | size }} posts covering C#, .NET, Angular, TypeScript, Linux, Raspberry Pi, networking, and the work journal.</p>
+    <a class="button" href="{{ site.baseurl }}/">Return to journal</a>
+  </div>
+</section>
+
+<section class="post-archive archive-list" aria-labelledby="all-posts-title">
+  <div class="container">
+    <div class="archive-heading">
+      <h2 id="all-posts-title">All articles</h2>
+      <p class="post-index">{{ site.posts | size }} entries / newest first</p>
+    </div>
+
+    <div class="posts">
+      {% for post in site.posts %}
+        <article class="post-card">
+          {% if post.image %}<a class="post-card__media" href="{{ site.baseurl }}{{ post.url }}"><img src="{{ post.image }}" alt="" loading="lazy"></a>{% endif %}
+          <time class="post-date" datetime="{{ post.date | date_to_xmlschema }}">{% if post.show_date != false %}{{ post.date | date: "%Y.%m.%d" }}{% else %}Archive{% endif %}</time>
+          <h3><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></h3>
+          <div class="entry">
+            {{ post.excerpt }}
+          </div>
+          <a href="{{ site.baseurl }}{{ post.url }}" class="read-more">Read post</a>
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>

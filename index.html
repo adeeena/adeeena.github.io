@@ -23,9 +23,10 @@ layout: default
     </div>
 
     <div class="posts">
-      {% for post in site.posts %}
+      {% for post in site.posts limit:8 %}
         <article class="post-card">
-          <time class="post-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y.%m.%d" }}</time>
+          {% if post.image %}<a class="post-card__media" href="{{ site.baseurl }}{{ post.url }}"><img src="{{ post.image }}" alt="" loading="lazy"></a>{% endif %}
+          <time class="post-date" datetime="{{ post.date | date_to_xmlschema }}">{% if post.show_date != false %}{{ post.date | date: "%Y.%m.%d" }}{% else %}Archive{% endif %}</time>
           <h3><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></h3>
           <div class="entry">
             {{ post.excerpt }}
@@ -36,7 +37,7 @@ layout: default
     </div>
 
     <div class="archive-action">
-      <a class="button" href="https://adena.dev">Explore portfolio</a>
+      <a class="button" href="{{ site.baseurl }}/archive/">Read all {{ site.posts | size }} posts</a>
     </div>
   </div>
 </section>
