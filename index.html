@@ -2,17 +2,41 @@
 layout: default
 ---
 
-<div class="posts">
-  {% for post in site.posts %}
-    <article class="post">
+<section class="journal-hero" aria-labelledby="journal-title">
+  <div class="container">
+    <span class="terminal-label">field notes / paris</span>
+    <h1 id="journal-title">Personal blog from Paris<span class="hero-dot" aria-hidden="true"></span></h1>
+    <p class="journal-hero__lead">Short observations from engineering, cartography, home projects, and the occasional argument with a badly designed interface.</p>
+    <a class="button" href="{{ site.posts.first.url | prepend: site.baseurl }}">Read latest post</a>
 
-      <h1><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></h1>
+    <div class="hero-floor">
+      <p>software engineer · product-minded · occasionally overinvested in lamps</p>
+      <p>{{ site.posts | size }} entries from the journal</p>
+    </div>
+  </div>
+</section>
+<section class="post-archive" aria-labelledby="archive-title">
+  <div class="container">
+    <div class="archive-heading">
+      <h2 id="archive-title">Latest field notes</h2>
+      <p class="post-index">{{ site.posts | size }} entries / newest first</p>
+    </div>
 
-      <div class="entry">
-        {{ post.excerpt }}
-      </div>
+    <div class="posts">
+      {% for post in site.posts %}
+        <article class="post-card">
+          <time class="post-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y.%m.%d" }}</time>
+          <h3><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></h3>
+          <div class="entry">
+            {{ post.excerpt }}
+          </div>
+          <a href="{{ site.baseurl }}{{ post.url }}" class="read-more">Read post</a>
+        </article>
+      {% endfor %}
+    </div>
 
-      <a href="{{ site.baseurl }}{{ post.url }}" class="read-more">Read More</a>
-    </article>
-  {% endfor %}
-</div>
+    <div class="archive-action">
+      <a class="button" href="https://adena.dev">Explore portfolio</a>
+    </div>
+  </div>
+</section>
