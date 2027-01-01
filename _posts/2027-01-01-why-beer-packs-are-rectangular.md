@@ -20,17 +20,11 @@ Turns out, shaving a little cardboard off the outside edge isn't the only thing 
 
 Supermarket shelves, kitchen cupboards, and fridge doors are built for narrower boxes. A long strip fits deep into a shelf where a wide square would hang off the front or waste space. Bottle counts force the issue too. People buy 8, 10, or 12 beers, and those numbers split cleanly into rectangles.
 
-![A narrow 2x5 pack fitting a shelf beside a square pack that sticks out](/images/beer-pack-illustrations/01-shelf-fit.svg)
-
 Shipping works the same way. If you pack rectangular boxes on a pallet, you can rotate every second layer so they overlap like bricks. That locks the stack together so it doesn't topple in the back of a truck. Square boxes are harder to interlock that way.
-
-![Alternating the direction of rectangular cases creates overlapping pallet layers](/images/beer-pack-illustrations/02-pallet-layers.svg)
 
 ## Carrying the weight
 
 There's also a decent guess about stiffness. When every bottle sits close to an outside wall, the cardboard sags less if you pick the pack up from one end. A wide square box might bend in the middle and drop your beer.
-
-![A tentative comparison of sag in narrow and wide beer cases](/images/beer-pack-illustrations/03-case-stiffness.svg)
 
 Take that part with a grain of salt, nobody in the thread confirmed it. Plus, a few people pointed out that most packs have internal dividers between every bottle anyway, so the real cardboard math is messier than just measuring the outer box.
 
