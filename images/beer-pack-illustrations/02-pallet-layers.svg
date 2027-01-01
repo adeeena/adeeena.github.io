@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title">
+  <title id="title">Alternating beer case directions interlock on a pallet</title>
+  <rect width="1600" height="900" fill="#fff"/>
+  <g fill="none" stroke="#171717" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M340 650h920M390 700h820M430 650v50m180-50v50m180-50v50m180-50v50m180-50v50"/>
+    <path d="M430 470h350v170H430zM790 470h350v170H790z"/>
+    <path d="M460 490v130m60-130v130m60-130v130m60-130v130m60-130v130"/>
+    <path d="M790 490v130m60-130v130m60-130v130m60-130v130m60-130v130"/>
+    <path d="M510 270h170v350H510zM700 270h170v350H700zM890 270h170v350H890z"/>
+    <path d="M530 300h130M530 365h130M530 430h130M530 495h130M530 560h130"/>
+    <path d="M720 300h130M720 365h130M720 430h130M720 495h130M720 560h130"/>
+    <path d="M910 300h130M910 365h130M910 430h130M910 495h130M910 560h130"/>
+  </g>
+  <g fill="none" stroke="#e87932" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1180 365c72 22 82 92 42 130"/>
+    <path d="m1200 480 20 24 24-19"/>
+    <path d="M1175 540h90"/>
+  </g>
+  <g fill="#171717">
+    <circle cx="1195" cy="280" r="30"/>
+    <path d="M1188 311h18l14 60-13 3-13-40-7 58h-14l-2-58-20 38-12-7 26-51z"/>
+    <path d="m1188 325-44 20 6 12 46-16z"/>
+    <path d="m1198 388-21 47 12 6 29-45zm-26 0-28 41 11 8 36-39z"/>
+  </g>
+  <circle cx="1186" cy="276" r="5" fill="#fff"/>
+  <circle cx="1203" cy="276" r="5" fill="#fff"/>
+  <g font-family="Arial, sans-serif" fill="#171717">
+    <text x="390" y="230" font-size="36">turn each layer</text>
+    <text x="1090" y="610" font-size="34">overlap</text>
+    <text x="350" y="770" font-size="32">pallet</text>
+  </g>
+  <path d="M415 245q60 20 124 0" fill="none" stroke="#c7473a" stroke-width="7" stroke-linecap="round"/>
+</svg>
